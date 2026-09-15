@@ -1,0 +1,1 @@
+Community wiki for [crossplane-mcp-server](https://github.com/ravibagri5/crossplane-mcp-server). Anything that must match a released binary lives in the repository, not here — see [what lives where](Home#what-lives-where). Not an official Crossplane or CNCF project.
